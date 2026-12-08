@@ -1,0 +1,11 @@
+# Never commit data, credentials, or private configs
+data/
+*.csv
+*.parquet
+*.json
+!package.json
+.env
+config_private.py
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
